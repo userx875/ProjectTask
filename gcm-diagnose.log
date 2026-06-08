@@ -1,0 +1,200 @@
+﻿Diagnose log at 2026-06-08T11:31:30Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26220)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\tousi
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=TOUSIF
+GIT_TRACE2_PARENT_SID=0d51ba16-0932-4796-9096-869caef6c119
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\tousi\OneDrive
+ChocolateyLastPathUpdate=133988441040765552
+PYTHON_BASIC_REPL=1
+SESSIONNAME=Console
+LANG=en_US.UTF-8
+TMP=C:\Users\tousi\AppData\Local\Temp
+PROCESSOR_REVISION=5000
+CLAUDE_CODE_SSE_PORT=56641
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+GIT_ASKPASS=c:\Users\tousi\AppData\Local\Programs\Microsoft VS Code\resources\app\extensions\git\dist\askpass.sh
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Users\tousi\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\tousi\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+ERLANG_HOME=C:\Program Files\Erlang OTP
+ProgramW6432=C:\Program Files
+PYTHONSTARTUP=c:\Users\tousi\AppData\Roaming\Code\User\workspaceStorage\c201bcd0346b587114f535c9d1d27f88\ms-python.python\pythonrc.py
+USERDOMAIN=TOUSIF
+EFC_8388_1592913036=1
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\tousi\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1\libnvvp;C:\ProgramData\chocolatey\bin;c:\Users\tousi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files (x86)\Microsoft\Edge\Application;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Users\tousi\AppData\Roaming\npm;C:\Users\tousi\AppData\Local\Programs\Ollama;C:\Program Files\Git LFS;C:\Users\tousi\an;C:\Program Files\NVIDIA Corporation\Nsight Compute 2023.1.0\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Users\tousi\.local\bin;C:\Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Amazon\AWSCLIV2\;C:\ProgramData\chocolatey\lib\mpvio.install\tools;C:\Program Files\Tesseract-OCR;;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\tousi\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\tousi\AppData\Local\Programs\Python\Python311\;E:\mcp\.venv\Scripts;C:\Program Files (x86)\Microsoft\Edge\Application;C:\Users\tousi\AppData\Roaming\npm;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Users\tousi\AppData\Local\Programs\Ollama;C:\Users\tousi\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\tousi\AppData\Roaming;c:\users\tousi\.local\bin;;C:\Users\tousi\AppData\Local\Microsoft\WindowsApps;c:\Users\tousi\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=25
+NUMBER_OF_PROCESSORS=12
+TMPDIR=C:\Users\tousi\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+PROMPT=$P$G
+TERM_PROGRAM_VERSION=1.105.0
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\tousi\AppData\Local\Programs\Microsoft VS Code\resources\app\extensions\git\dist\askpass-main.js
+ProgramFiles(x86)=C:\Program Files (x86)
+PUBLIC=C:\Users\Public
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-e209964a30-sock
+GIT_LFS_PATH=C:\Program Files\Git LFS
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+CUDA_PATH_V12_1=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1
+VSCODE_NONCE=b1591c58-c5e9-44f4-8384-27d005e6c74c
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_25576_JVVBJWLEEADJLQZU
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramFiles=C:\Program Files (x86)
+ChocolateyInstall=C:\ProgramData\chocolatey
+VSCODE_GIT_ASKPASS_NODE=C:\Users\tousi\AppData\Local\Programs\Microsoft VS Code\Code.exe
+OLLAMA_MODELS=C:\Users\tousi\.ollama\models
+ORIGINAL_XDG_CURRENT_DESKTOP=undefined
+CUDA_PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.1
+HOME=C:\Users\tousi
+SystemRoot=C:\WINDOWS
+CommonProgramW6432=C:\Program Files\Common Files
+LOGONSERVER=\\TOUSIF
+USERPROFILE=C:\Users\tousi
+COLORTERM=truecolor
+USERDOMAIN_ROAMINGPROFILE=TOUSIF
+GROQ_API_KEY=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
+APPDATA=C:\Users\tousi\AppData\Roaming
+HOMEDRIVE=C:
+PSModulePath=C:\Users\tousi\Documents\WindowsPowerShell\Modules;
+USERNAME=tousi
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+OneDriveConsumer=C:\Users\tousi\OneDrive
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\tousi\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\tousi\AppData\Local\Temp\7410477490a63cfc53f5e24e'... OK
+Reading from temporary file 'C:\Users\tousi\AppData\Local\Temp\7410477490a63cfc53f5e24e'... OK
+Deleting temporary file 'C:\Users\tousi\AppData\Local\Temp\7410477490a63cfc53f5e24e'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\tousi
+UserDataDirectoryPath: C:\Users\tousi\.gcm
+GetCurrentDirectory(): C:\Users\tousi\OneDrive\Desktop\testing\ProjectTask
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:64132/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.49.0.windows.1'
+Locating current repository...Git repository at 'C:/Users/tousi/OneDrive/Desktop/testing/ProjectTask/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/tousi/.gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/tousi/.gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/tousi/.gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/tousi/.gitconfig	filter.lfs.required=true
+file:C:/Users/tousi/.gitconfig	user.name=userx875
+file:C:/Users/tousi/.gitconfig	user.email=userx9695@example.com
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	branch.main.vscode-merge-base=origin/main
+file:.git/config	remote.origin.url=https://github.com/userx875/Project-Task.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\tousi\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\tousi\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
